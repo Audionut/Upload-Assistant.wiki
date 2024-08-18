@@ -5,7 +5,7 @@ There is a docker image available for Upload-Assistant that is automatically bui
 docker run --rm -it --network=host \
 -v /full/path/to/config.py:/Upload-Assistant/data/config.py \
 -v /full/path/to/downloads:/downloads \
-ghcr.io/l4gsp1ke/upload-assistant:master /downloads/path/to/content --help
+ghcr.io/audionut/upload-assistant:master /downloads/path/to/content --help
 ```
 The paths in your config file need to refer to paths inside the docker image, same with path provided for file.  May need to utilize remote path mapping for your client.
 
@@ -16,7 +16,7 @@ docker run --rm -it --network=host \
 -v /full/path/to/config.py:/Upload-Assistant/data/config.py \
 -v /full/path/to/downloads:/downloads \
 -v /full/path/to/BT_backup:/BT_backup \
-ghcr.io/l4gsp1ke/upload-assistant:master /downloads/path/to/content --help
+ghcr.io/audionut/upload-assistant:master /downloads/path/to/content --help
 ```
 
 ## What if I want to utilize re-using torrents and I use rtorrent/rutorrent?
@@ -26,21 +26,21 @@ docker run --rm -it --network=host \
 -v /full/path/to/config.py:/Upload-Assistant/data/config.py \
 -v /full/path/to/downloads:/downloads \
 -v /full/path/to/session/folder:/session \
-ghcr.io/l4gsp1ke/upload-assistant:master /downloads/path/to/content --help
+ghcr.io/audionut/upload-assistant:master /downloads/path/to/content --help
 ```
 
 ## What is docker?
 Google is your friend
 
 ## How do I update the docker image? 
-`docker pull ghcr.io/l4gsp1ke/upload-assistant:master`
+`docker pull ghcr.io/audionut/upload-assistant:master`
 
 ## How do I use an image of a specific commit?
 ```
 docker run --rm -it --network=host \
 -v /full/path/to/config.py:/Upload-Assistant/data/config.py \
 -v /full/path/to/downloads:/downloads \
-ghcr.io/l4gsp1ke/upload-assistant:abc123 /downloads/path/to/content --help
+ghcr.io/audionut/upload-assistant:abc123 /downloads/path/to/content --help
 ```
 Where abc123 is the first 6 digits of the hash of the commit
 
@@ -56,7 +56,7 @@ function upload(){
         args="${args[@]@Q}"
         echo $args
         docker pull ghcr.io/l4gsp1ke/upload-assistant:master
-        eval "docker run --rm -it --network=host -v /full/path/to/config.py:/Upload-Assistant/data/config.py -v /full/path/to/downloads:/downloads -v /full/path/to/BT_backup:/BT_backup ghcr.io/l4gsp1ke/upload-assistant:master ${args}"
+        eval "docker run --rm -it --network=host -v /full/path/to/config.py:/Upload-Assistant/data/config.py -v /full/path/to/downloads:/downloads -v /full/path/to/BT_backup:/BT_backup ghcr.io/audionut/upload-assistant:master ${args}"
 }
 ```
 This prints out the parameters passed as well so you can see for sure what is happening.
