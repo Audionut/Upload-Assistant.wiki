@@ -1,3 +1,5 @@
+CREDITS: To the author/s at Aither.
+
 ## How to install L4G natively on Unraid
 
  Disclaimer: This guide comes as is, and i do not claim to be someone who knows how to fix things if you break it
