@@ -9,8 +9,9 @@ As unraid is completely focused on docker, i was having issues installing L4g to
 So here are the steps you will need to take to get l4g to work directly on unraid.
 ```
 1. You will need the nerd tools package, this can be installed from CA app. 
-After that enable this packages Spoiler
+After that enable this packages
 ```
+![](https://images2.imgbox.com/3f/d2/vPw50sqv_o.png?)
 
 *Not sure which ones are absolutely essential but i got it working with the ones shown in screenshot, you can probably check by uninstalling some and see if it still works.
 ```
