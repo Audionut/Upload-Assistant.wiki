@@ -61,7 +61,7 @@ docker run \
   -v '/mnt/user/share_media':'/data':'rw' \
   -v '/mnt/user/appdata/l4g-upload-assistant/config.py':'/Upload-Assistant/data/config.py':'rw' \
   -v '/mnt/user/appdata/qbittorrent/qBittorrent/BT_backup/':'/BT_backup':'rw' \
-  -v '/mnt/user/appdata/l4g-upload-assistant/tmp':'/Upload-Assistant/tmp':'rw' 'ghcr.io/audionut/upload-assistant:master' \
+  -v '/mnt/user/appdata/l4g-upload-assistant/tmp':'/Upload-Assistant/tmp':'rw' 'ghcr.io/audionut/upload-assistant:latest' \
   -f /dev/null
 
 docker exec -it l4g-upload-assistant-cli /bin/sh
@@ -93,7 +93,7 @@ Next replace it with
 ```
 services:
   l4g-upload-assistant-cli:
-    image: ghcr.io/audionut/upload-assistant:master
+    image: ghcr.io/audionut/upload-assistant:latest
     container_name: l4g-upload-assistant-cli
     restart: unless-stopped
     networks:
