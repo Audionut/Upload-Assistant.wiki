@@ -1,7 +1,8 @@
 There is a docker image available for Upload-Assistant that is automatically built within a few minutes of each release. 
 
 See this video which covers many aspects of docker itself, and setting up for UA.
-`https://videos.badkitty.zone/ua`
+
+https://videos.badkitty.zone/ua
 
 ## Usage?
 ```
