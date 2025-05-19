@@ -13,9 +13,6 @@ ghcr.io/audionut/upload-assistant:latest /downloads/path/to/content --help
 ```
 The paths in your config file need to refer to paths inside the docker image, same with path provided for file.  May need to utilize remote path mapping for your client.
 
-## What if I want to utilize re-using torrents and I use qbit?
-Add another -v line to your command to expose your BT_Backup folder, and set the path in your config to /BT_Backup
-
 ## Config-generator
 ```
 docker run --rm -it --network=host \
@@ -24,6 +21,9 @@ docker run --rm -it --network=host \
 --entrypoint python \
 ghcr.io/audionut/upload-assistant:master /Upload-Assistant/config-generator.py
 ```
+
+## What if I want to utilize re-using torrents and I use qbit?
+Add another -v line to your command to expose your BT_Backup folder, and set the path in your config to /BT_Backup
 
 ```
 docker run --rm -it --network=host \
