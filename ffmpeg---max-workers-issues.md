@@ -1,0 +1,25 @@
+Some users, particularly on seedboxes, may have an outdated/limited ffmpeg installed that will not function correctly with UA.
+
+One method to check is below:
+```bash
+`which ffmpeg` -v quiet -hide_banner -version | grep -q -- --enable-libzimg && echo "FFmpeg compiled with libzimg" || echo "FFmpeg not compiled with libzimg"
+```
+
+Since UA version 5.2.0, you can now provide a static binary for UA to use. Create a folder named `ffmpeg` within the UA bin directory: https://github.com/Audionut/Upload-Assistant/tree/master/bin
+
+And place the ffmpeg binary `ffmpeg` within this folder.
+
+The following repos have been suggested as suitable ffmpeg binaries:
+
+https://github.com/BtbN/FFmpeg-Builds/releases/tag/latest
+
+https://github.com/eugeneware/ffmpeg-static
+
+ppkhoa says:
+> Another way to do this is adding to the start of PATH environment variable the extracted `ffmpeg<version>/bin` path from the release bundles linked above and UA will use that instead.
+> 
+> Example, in my own environment, added this line in `~/.profile`
+> 
+> ```
+> export PATH="/home/ppkhoa/ffmpeg-master-latest-linux64-gpl/bin:$PATH"
+> ```
