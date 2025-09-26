@@ -23,3 +23,5 @@ ppkhoa says:
 > ```
 > export PATH="/home/ppkhoa/ffmpeg-master-latest-linux64-gpl/bin:$PATH"
 > ```
+
+Continued issue may be resolved by setting `use_libplacebo` to `False` in config https://github.com/Audionut/Upload-Assistant/blob/b7aea987b147e903115e46121675b91549ad017c/data/example-config.py#L82
