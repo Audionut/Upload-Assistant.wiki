@@ -11,7 +11,7 @@ And place the ffmpeg binary `ffmpeg` within this folder.
 
 The following repos have been suggested as suitable ffmpeg binaries:
 
-https://github.com/BtbN/FFmpeg-Builds/releases/tag/latest
+~~https://github.com/BtbN/FFmpeg-Builds/releases/tag/latest~~ // Some issues have been reported with these builds.
 
 https://github.com/eugeneware/ffmpeg-static
 
