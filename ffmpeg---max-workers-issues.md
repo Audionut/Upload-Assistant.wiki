@@ -15,6 +15,8 @@ The following repos have been suggested as suitable ffmpeg binaries:
 
 https://github.com/eugeneware/ffmpeg-static
 
+For Windows, the author uses `ffmpeg-git-essentials.7z` from https://www.gyan.dev/ffmpeg/builds/
+
 ppkhoa says:
 > Another way to do this is adding to the start of PATH environment variable the extracted `ffmpeg<version>/bin` path from the release bundles linked above and UA will use that instead.
 > 
