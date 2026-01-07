@@ -6,12 +6,12 @@ This install is for those who want to have the GUI for UA present on their syste
 **Standard Installation**
 
 1. Read some docker instructions if needed https://github.com/Audionut/Upload-Assistant/wiki/Docker
-1a. Read some notes on the webui https://github.com/Audionut/Upload-Assistant/blob/master/docs/web-ui.md
-2. Create your Upload-Assistant folder with /data/* sub folder for the config.py. 
-3. Copy `config.py` into your Upload-Assistant/data/* folder.
-4. Download the [docker-compose.yml](https://github.com/Audionut/Upload-Assistant/blob/master/docker-compose.yml) from GitHub. Drop into your Upload-Assistant folder.
-5. Update the docker-compose.yml file for desired ports.
-6. Update the docker-compose.yml for your desired mounting paths.
+2. Read some notes on the webui https://github.com/Audionut/Upload-Assistant/blob/master/docs/web-ui.md
+3. Create your Upload-Assistant folder with /data/* sub folder for the config.py. 
+4. Copy `config.py` into your Upload-Assistant/data/* folder.
+5. Download the [docker-compose.yml](https://github.com/Audionut/Upload-Assistant/blob/master/docker-compose.yml) from GitHub. Drop into your Upload-Assistant folder.
+6. Update the docker-compose.yml file for desired ports.
+7. Update the docker-compose.yml for your desired mounting paths.
 
 In terminal, navigate to the directory:
 
